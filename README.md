@@ -102,13 +102,6 @@ An automation workflow using **n8n, MySQL, and Gmail APIs** to collect and organ
 **Highlights:** Workflow automation • API integration • Database-backed pipelines
 
 ---
-
-### 🧾 AI Document Search RAG Chatbot
-
-A document question-answering application using **LangChain, Hugging Face embeddings, FAISS, and Python backend services**.
-
-**Highlights:** Document ingestion • Embeddings • Vector search • Context-aware generation
-
 ---
 
 ## 🛠️ Tech Stack
